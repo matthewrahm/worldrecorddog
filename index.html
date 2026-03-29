@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WORLD RECORD DOG — $RECORD</title>
+  <meta name="description" content="The first meme coin to apply for a Guinness World Record. Racing to $10M market cap faster than $WIF. The clock is ticking.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Permanent+Marker&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/jpeg" href="Guinesssssssss.jpeg">
+</head>
+<body>
+
+  <!-- GRAIN OVERLAY -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- PARTICLE CANVAS -->
+  <canvas id="particles" aria-hidden="true"></canvas>
+
+
+  <!-- TOP MARQUEE -->
+  <div class="marquee marquee--top" aria-hidden="true">
+    <div class="marquee__track">
+      <span class="marquee__item">$RECORD TO $10M</span>
+      <span class="marquee__sep">///</span>
+      <span class="marquee__item marquee__item--data" data-mq-mcap>$?.???</span>
+      <span class="marquee__sep">///</span>
+      <span class="marquee__item">WORLD RECORD ATTEMPT IN PROGRESS</span>
+      <span class="marquee__sep">///</span>
+      <span class="marquee__item">FASTER THAN $WIF OR WE GO HOME</span>
+      <span class="marquee__sep">///</span>
+      <span class="marquee__item marquee__item--data" data-mq-mcap>$?.???</span>
+      <span class="marquee__sep">///</span>
+      <span class="marquee__item">THE CLOCK IS TICKING</span>
+      <span class="marquee__sep">///</span>
+      <span class="marquee__item">GUINNESS APPLICATION FILED</span>
+      <span class="marquee__sep">///</span>
+      <!-- DUPLICATE FOR SEAMLESS LOOP -->
+      <span class="marquee__item">$RECORD TO $10M</span>
+      <span class="marquee__sep">///</span>
+      <span class="marquee__item marquee__item--data" data-mq-mcap>$?.???</span>
+      <span class="marquee__sep">///</span>
+      <span class="marquee__item">WORLD RECORD ATTEMPT IN PROGRESS</span>
+      <span class="marquee__sep">///</span>
+      <span class="marquee__item">FASTER THAN $WIF OR WE GO HOME</span>
+      <span class="marquee__sep">///</span>
+      <span class="marquee__item marquee__item--data" data-mq-mcap>$?.???</span>
+      <span class="marquee__sep">///</span>
+      <span class="marquee__item">THE CLOCK IS TICKING</span>
+      <span class="marquee__sep">///</span>
+      <span class="marquee__item">GUINNESS APPLICATION FILED</span>
+      <span class="marquee__sep">///</span>
+    </div>
+  </div>
+
+  <!-- ===== HERO + RACE ===== -->
+  <section class="hero" id="hero">
+    <!-- STAMPS (hero-scoped) -->
+    <div class="stamp stamp--verified" style="--x:85%;--y:6%;--rot:-12deg" aria-hidden="true">VERIFIED</div>
+    <div class="stamp stamp--live" style="--x:2%;--y:25%;--rot:8deg" aria-hidden="true">LIVE</div>
+    <div class="stamp stamp--record" style="--x:88%;--y:52%;--rot:-6deg" aria-hidden="true">RECORD ATTEMPT</div>
+    <div class="stamp stamp--official" style="--x:3%;--y:68%;--rot:14deg" aria-hidden="true">OFFICIAL</div>
+    <div class="hero__logo-wrap">
+      <img src="Guinesssssssss.jpeg" alt="World Record Dog" class="hero__logo">
+      <span class="hero__logo-stamp">WORLD RECORD DOG</span>
+    </div>
+
+    <div class="hero__title-cluster">
+      <span class="hero__title-big">$RECORD</span>
+      <span class="hero__title-sub">vs $WIF</span>
+      <span class="hero__title-accent">THE RACE IS ON</span>
+    </div>
+
+    <!-- COUNTDOWN -->
+    <div class="hero__countdown">
+      <div class="countdown__badge">LIVE</div>
+      <div class="countdown__grid">
+        <div class="countdown__unit">
+          <span class="countdown__number" id="cd-days">00</span>
+          <span class="countdown__label">DAYS</span>
+        </div>
+        <span class="countdown__sep">:</span>
+        <div class="countdown__unit">
+          <span class="countdown__number" id="cd-hours">00</span>
+          <span class="countdown__label">HRS</span>
+        </div>
+        <span class="countdown__sep">:</span>
+        <div class="countdown__unit">
+          <span class="countdown__number" id="cd-mins">00</span>
+          <span class="countdown__label">MIN</span>
+        </div>
+        <span class="countdown__sep">:</span>
+        <div class="countdown__unit">
+          <span class="countdown__number" id="cd-secs">00</span>
+          <span class="countdown__label">SEC</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- RACE COMPARISON -->
+    <div class="race">
+      <div class="race__col race__col--ours">
+        <div class="race__token">$RECORD</div>
+        <div class="race__time" id="race-time-ours">00:00:00:00</div>
+        <div class="race__bar">
+          <div class="race__bar-fill" id="race-fill-ours"></div>
+        </div>
+        <div class="race__status" id="race-status">RACING...</div>
+      </div>
+
+      <div class="race__vs">VS</div>
+
+      <div class="race__col race__col--wif">
+        <div class="race__token">$WIF</div>
+        <div class="race__time">05:14:32:45</div>
+        <div class="race__bar">
+          <div class="race__bar-fill race__bar-fill--done"></div>
+        </div>
+        <div class="race__status race__status--done">RECORD HOLDER</div>
+      </div>
+    </div>
+
+    <!-- MARKET CAP -->
+    <div class="hero__mcap">
+      <span class="hero__mcap-label">MARKET CAP</span>
+      <span class="hero__mcap-value" id="mcap-value">$?.???</span>
+      <div class="hero__mcap-bar">
+        <div class="hero__mcap-bar-fill" id="progress-fill"></div>
+      </div>
+      <span class="hero__mcap-target">TARGET: $10,000,000</span>
+    </div>
+  </section>
+
+  <!-- ===== STATS / TRACKER ===== -->
+  <section class="stats" id="stats">
+    <div class="stats__block stats__block--big">
+      <span class="stats__label">PROGRESS TO $10M</span>
+      <span class="stats__number" id="progress-pct">0.00%</span>
+    </div>
+
+    <div class="stats__block stats__block--medium">
+      <span class="stats__label">TIME ELAPSED</span>
+      <span class="stats__number" id="stats-elapsed">0d 0h 0m</span>
+    </div>
+
+    <div class="stats__block stats__block--small">
+      <span class="stats__label">$WIF'S TIME</span>
+      <span class="stats__number">5d 14h 32m</span>
+    </div>
+
+    <div class="stats__block stats__block--accent">
+      <span class="stats__label">STATUS</span>
+      <span class="stats__number" id="stats-status">RACING</span>
+    </div>
+
+    <div class="milestones">
+      <div class="milestone" data-threshold="0"><span>$0</span></div>
+      <div class="milestone" data-threshold="100000"><span>$100K</span></div>
+      <div class="milestone" data-threshold="500000"><span>$500K</span></div>
+      <div class="milestone" data-threshold="1000000"><span>$1M</span></div>
+      <div class="milestone" data-threshold="5000000"><span>$5M</span></div>
+      <div class="milestone" data-threshold="10000000"><span>$10M</span></div>
+    </div>
+  </section>
+
+  <!-- DIVIDER -->
+  <hr class="section-rule" aria-hidden="true">
+
+  <!-- ===== BUY + SOCIALS ===== -->
+  <section class="buy" id="buy">
+    <div class="buy__heading">GET $RECORD</div>
+
+    <div class="buy__ca" id="ca-box">
+      <span class="buy__ca-label">CONTRACT ADDRESS</span>
+      <span class="buy__ca-value" id="ca-address">YOUR_CONTRACT_ADDRESS_HERE</span>
+      <span class="buy__ca-copy">CLICK TO COPY</span>
+      <div class="buy__ca-toast" id="ca-toast">COPIED!</div>
+    </div>
+
+    <div class="buy__links">
+      <a href="#" class="buy__link buy__link--primary" id="buy-pump" target="_blank" rel="noopener">BUY ON PUMP.FUN</a>
+      <a href="#" class="buy__link" id="buy-jup" target="_blank" rel="noopener">JUPITER</a>
+      <a href="#" class="buy__link" id="buy-dex" target="_blank" rel="noopener">DEXSCREENER</a>
+    </div>
+
+    <div class="buy__social">
+      <a href="https://x.com/DogWifRecord" target="_blank" rel="noopener" class="buy__social-link">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        @DogWifRecord
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p class="footer__disclaimer">This website is for entertainment purposes only. Nothing here is financial advice. DYOR.</p>
+    <p class="footer__cheeky">"Guinness World Records has not yet endorsed this attempt."</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
